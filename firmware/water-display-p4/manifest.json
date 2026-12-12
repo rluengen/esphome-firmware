@@ -1,0 +1,24 @@
+{
+  "name": "water-display-p4",
+  "version": "1.0.1",
+  "builds": [
+    {
+      "chipFamily": "ESP32-P4",
+      "ota": {
+        "md5": "752978e4a8c97e396b4b14986991dc12",
+        "path": "https://github.com/rluengen/esphome-firmware/releases/download/water-display-p4-v1.0.1/water-display-p4.ota.bin",
+        "summary": "First release",
+        "release_url": "https://github.com/rluengen/esphome-firmware/releases/tag/water-display-p4-v1.0.1"
+      }
+    }
+  ],
+  "build_metadata": {
+    "esphome_version": "2026.11.3",
+    "esp_idf_version": "5.5.6",
+    "build_time": "2026-12-12 13:20:52 -0800",
+    "config_hash": 750891442,
+    "git_sha": "b32a4bd",
+    "dirty": false,
+    "api_key_mode": "runtime"
+  }
+}
